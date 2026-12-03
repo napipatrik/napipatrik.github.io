@@ -22,7 +22,7 @@ exports.getResponse = async function (prompt, history) {
   const result = await ai.generateText({
     model,
     maxOutputTokens: 4000,
-    messages: [
+    instructions: [
       {
         role: 'system',
         content: `Te vagy Patrik (Napipatrik), a napipatrik.hu weboldal minimalista mesterséges intelligenciája.
@@ -77,6 +77,8 @@ ${history.map(item => `- ${item}`).join('\n')}
 A korábbi üzenetek tartalmazzák az üzenet elküldésének idejét és a felhasználó nevét.
 Formátum: [YYYY.MM.DD. HH:MM:SS] Felhasználónév: üzenet szövege`,
       },
+    ],
+    messages: [
       {
         role: 'user',
         content: prompt,

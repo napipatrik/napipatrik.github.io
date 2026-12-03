@@ -18,13 +18,13 @@
   },
   "homepage": "https://github.com/napipatrik/napipatrik.github.io#readme",
   "dependencies": {
-    "@ai-sdk/anthropic": "^2.0.40",
-    "@ai-sdk/openai": "^2.0.59",
-    "@discordjs/builders": "^1.13.0",
-    "@discordjs/rest": "^2.6.0",
-    "@redis/client": "^5.9.0",
-    "ai": "^5.0.86",
-    "discord-api-types": "^0.38.31",
-    "discord.js": "^14.24.2"
+    "@ai-sdk/anthropic": "^4.0.114",
+    "@ai-sdk/openai": "^4.0.129",
+    "@discordjs/builders": "^1.15.0",
+    "@discordjs/rest": "^2.6.3",
+    "@redis/client": "^6.4.0",
+    "ai": "^7.0.189",
+    "discord-api-types": "^0.38.62",
+    "discord.js": "^14.28.1"
   }
 }
